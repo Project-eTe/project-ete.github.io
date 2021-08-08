@@ -91,6 +91,9 @@ collections:
   docs:
     permalink: "/:collection/:path/"
     output: true
+  policy:
+    permalink: "/:collection/:path/"
+    output: true
 
 just_the_docs:
   # Define which collections are used in just-the-docs
@@ -104,4 +107,8 @@ just_the_docs:
       nav_exclude: false
       # Exclude the collection from the search
       # Supports true or false (default)
+      search_exclude: false
+    policy:
+      name: Policy
+      nav_exclude: false
       search_exclude: false
