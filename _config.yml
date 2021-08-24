@@ -83,7 +83,7 @@ search:
 
 heading_anchors: true
 
-color_scheme: dark
+# color_scheme: dark
 
 # Define Jekyll collections
 collections:
