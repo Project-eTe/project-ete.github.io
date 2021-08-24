@@ -101,7 +101,7 @@ just_the_docs:
     # Reference the "docs" collection
     docs:
       # Give the collection a name
-      name: Documentation
+      name: 설명서
       # Exclude the collection from the navigation
       # Supports true or false (default)
       nav_exclude: false
@@ -109,6 +109,6 @@ just_the_docs:
       # Supports true or false (default)
       search_exclude: false
     policy:
-      name: Policy
+      name: 정책
       nav_exclude: false
       search_exclude: false
