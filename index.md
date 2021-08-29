@@ -1,7 +1,28 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: home
+title:  "eTeBot Docs"
+date:   2021-08-29 21:27:20 +0900
+categories: index
 ---
-hello
+# eTeBot Docs
+---
+
+Project eTe가 운영하는 서버 관리 봇, eTeBot의 공식 문서입니다.
+
+이 문서는 eTeBot을 활용하는 방법을 안내합니다.
+
+eTeBot은 다양한 기능을 여러분께 선보이기 위해 노력합니다. 여러분의 편의를 제공하기 위해 다양한 노력을 할 것이며, 각 기능은 플러그인이라는 이름으로 여러분들께 제공됩니다.
+
+## 음성채널 플러그인
+
+![음성채널 플러그인](assets/img/voice-channel-plugin-poc.gif)
+
+유저들이 자유롭게 음성채널을 만들고 소통할 수 있게 도와주세요! 이 플러그인을 활용하면 언제든 유저들이 자신만의 음성채널을 만들 수 있습니다.
+
+| [어떻게 쓸 수 있나요? (문서로 이동하기)](docs/voicechannel/index)
+
+## 소통이 필요하신가요?
+
+* [공식 디스코드 바로가기](https://discord.gg/jnUZukZ)
+* [홈페이지 바로가기](https://etebot.io)
+* [이메일 보내기 (contact@etebot.io)](mailto:contact@etebot.io)
