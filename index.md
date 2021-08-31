@@ -15,7 +15,7 @@ eTeBot은 여러분들께 디스코드를 통해 새롭고 편한 경험을 제�
 
 ## 음성채널 플러그인
 
-![음성채널 플러그인](assets/img/voice-channel-plugin-poc.gif)
+![음성채널 플러그인](assets/img/voice-channel/plugin-poc.gif)
 
 유저들이 자유롭게 음성채널을 만들고 소통할 수 있게 도와주세요! 이 플러그인을 활용하면 언제든 유저들이 자신만의 음성채널을 만들 수 있습니다.
 

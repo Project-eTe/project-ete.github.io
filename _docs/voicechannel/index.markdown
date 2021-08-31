@@ -10,7 +10,7 @@ has_children: true
 
 eTeBot의 음성채널 플러그인을 통해 유저들끼리 소통할 수 있는 공간을 유저가 직접 만들 수 있게 해주세요! 관리자의 설정 한 번으로 유저가 공간을 만들 수 있게 할 수 있습니다.
 
-![Voice Channel Plugin PoC](/assets/img/voice-channel-plugin-poc.gif)
+![Voice Channel Plugin PoC](/assets/img/voice-channel/plugin-poc.gif)
 
 ## 용어 정의
 
