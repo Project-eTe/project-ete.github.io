@@ -1,10 +1,10 @@
 ---
 layout: post
-title:  "2. 열린 공간"
+title:  "3. 열린 공간"
 date:   2021-08-24 23:40:39 +0900
 categories: plugin voicechannel
 parent: "음성채널 플러그인"
-nav_order: 2
+nav_order: 3
 ---
 # 열린 공간
 ---
