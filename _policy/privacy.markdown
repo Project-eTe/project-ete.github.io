@@ -2,7 +2,7 @@
 layout: post
 title:  "개인정보처리방침"
 date:   2021-07-21 19:00:54 +0900
-categories: jekyll update
+categories: policy
 ---
 # Project eTe 개인정보 처리방침
 ---
