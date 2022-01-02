@@ -1,6 +1,5 @@
 FROM jekyll/jekyll
 
-COPY . /srv/jekyll
-RUN chown -R jekyll:jekyll /srv/jekyll
+COPY --chown=jekyll . /srv/jekyll
 
 ENTRYPOINT [ "jekyll", "serve" ]
