@@ -4,3 +4,4 @@ services:
     build: .
     ports:
       - "4000:4000"
+    command: --host doc-test.etebot.io
