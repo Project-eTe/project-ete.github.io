@@ -15,7 +15,7 @@ nav_order: 1
 
 아래 링크로 접속해 서버에 eTeBot을 초대해주세요.
 
-[eTeBot 초대하기](https://discord.com/api/oauth2/authorize?client_id=716480850337988660&permissions=285286416&scope=bot)
+[eTeBot 초대하기](https://discord.com/api/oauth2/authorize?client_id=716480850337988660&permissions=285286416&scope=applications.commands%20bot)
 
 ## 관리 공간 생성
 
