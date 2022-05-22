@@ -17,34 +17,33 @@ nav_order: 1
 
 [eTeBot 초대하기](https://discord.com/api/oauth2/authorize?client_id=716480850337988660&permissions=285286416&scope=applications.commands%20bot)
 
-## 관리 공간 생성
-
-음성 채널 플러그인을 시작하기 위해서는 먼저 관리 공간을 생성해야 합니다. eTeBot이 메세지를 볼 수 있는 채널에서 `-voice` 를 입력해주세요. `-voice` 명령어는 관리 채널이 없을 때 관리 채널을 만들어주는 역할을 합니다.
-
-![관리 공간 생성](/assets/img/voice-channel/create-manage-space.gif)
-
 ## 열린 공간 생성
 
-이제 유저들이 음성 채널을 만들 수 있도록 열린 공간을 생성해보도록 하겠습니다.
+유저들이 음성 채널을 만들 수 있도록 열린 공간을 생성해보도록 하겠습니다.
 
-1. 관리 채널로 이동하여 `🛠️ 공간 생성` 버튼을 누릅니다.
-    ![관리 채널 메인 뷰](/assets/img/voice-channel/main-view.png)
-2. 열린 공간을 만들 예정이기 때문에 `👥 열린 공간` 버튼을 누릅니다.
-    ![공간 선택 뷰](/assets/img/voice-channel/space-type-view.png)
-
-    | 공간 유형이 열린 공간밖에 없을 경우 이 단계를 건너뛸 수 있습니다.
-3. 공간 이름을 입력합니다.  
-    ![공간 이름 입력](/assets/img/voice-channel/name-view.png)
-4. 공간 생성되었습니다.  
-    ![공간 생성 완료](/assets/img/voice-channel/created-view.png)
+|------|---|
+|![관리 명령어](/assets/img/voice-channel/manage-command.png){: width="300"}|1. `/voice 관리` 명령어를 입력해 관리 메세지를 엽니다.|
+|![관리 채널 메인 뷰](/assets/img/voice-channel/main-view.png){: width="300"}|2. `🛠️ 공간 생성` 버튼을 누릅니다.|
+|![공간 선택 뷰](/assets/img/voice-channel/space-type-view.png){: width="300"}|3. 열린 공간을 만들 것이기 때문에 `👥 열린 공간` 버튼을 누릅니다.|
+|![공간 이름 입력](/assets/img/voice-channel/name-modal.png){: width="300"}|4. 공간 이름을 입력합니다.|
+|![공간 생성 완료](/assets/img/voice-channel/created-view.png){: width="300"}|5. 공간이 생성되었습니다.|
 
 ## 안내 문구 변경
 
-생성된 채널 중 `📌사용방법` 채널에 들어간 뒤 이 채널에서 안내하고자 하는 문구를 입력합니다.
+생성된 채널 중 `📌사용방법` 채널은 **안내 채널**입니다. 이 채널에는 사용자에게 생성한 공간을 어떻게 사용하는지 안내할 수 있습니다.
 
-![안내 문구 변경](/assets/img/voice-channel/welcome-channel.gif)
+![안내 문구 예시](/assets/img/voice-channel/example-welcome-message.png)
 
-| 안내 문구를 두 줄 이상 작성한 경우 가장 윗 줄은 제목이 되며, 디스코드 특수 문자를 모두 활용할 수 있습니다.
+본 안내 문구를 수정해보겠습니다.
+
+|------|---|
+|![관리 명령어](/assets/img/voice-channel/manage-command.png){: width="300"}|1. `/voice 관리` 명령어를 입력해 관리 메세지를 엽니다.|
+|![관리 채널 메인 뷰](/assets/img/voice-channel/main-view.png){: width="300"}|2. `🛠️ 공간 관리` 버튼을 누릅니다.|
+|![공간 선택 뷰](/assets/img/voice-channel/space-list-view.png){: width="300"}|3. 안내 문구를 변경할 공간을 선택해주세요.|
+|![안내 문구 입력](/assets/img/voice-channel/input-welcome-message.png){: width="300"}|4. 안내 문구를 입력해주세요.|
+|![변경된 안내 문구](/assets/img/voice-channel/changed-welcome-message.png){: width="300"}|5. 안내 문구가 변경되었습니다.|
+
+| 디스코드 특수 문자를 모두 활용할 수 있습니다.
 
 ## 테스트
 
