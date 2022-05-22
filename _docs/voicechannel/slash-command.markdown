@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "2. 슬래시 커맨드 전환 안내"
+title:  "Ex1. 슬래시 커맨드 전환 안내"
 date:   2022-01-20 19:19:06 +0900
 categories: plugin voicechannel slashcommand
 parent: "음성채널 플러그인"
