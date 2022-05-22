@@ -22,11 +22,11 @@ nav_order: 1
 유저들이 음성 채널을 만들 수 있도록 열린 공간을 생성해보도록 하겠습니다.
 
 |------|---|
-|![관리 명령어](/assets/img/voice-channel/manage-command.png){: width="300"}|1. `/voice 관리` 명령어를 입력해 관리 메세지를 엽니다.|
-|![관리 채널 메인 뷰](/assets/img/voice-channel/main-view.png){: width="300"}|2. `🛠️ 공간 생성` 버튼을 누릅니다.|
-|![공간 선택 뷰](/assets/img/voice-channel/space-type-view.png){: width="300"}|3. 열린 공간을 만들 것이기 때문에 `👥 열린 공간` 버튼을 누릅니다.|
-|![공간 이름 입력](/assets/img/voice-channel/name-modal.png){: width="300"}|4. 공간 이름을 입력합니다.|
-|![공간 생성 완료](/assets/img/voice-channel/created-view.png){: width="300"}|5. 공간이 생성되었습니다.|
+|![관리 명령어](/assets/img/voice-channel/manage-command.png){: width="350"}|1. `/voice 관리` 명령어를 입력해 관리 메세지를 엽니다.|
+|![관리 채널 메인 뷰](/assets/img/voice-channel/main-view.png){: width="350"}|2. `🛠️ 공간 생성` 버튼을 누릅니다.|
+|![공간 선택 뷰](/assets/img/voice-channel/space-type-view.png){: width="350"}|3. 열린 공간을 만들 것이기 때문에 `👥 열린 공간` 버튼을 누릅니다.|
+|![공간 이름 입력](/assets/img/voice-channel/name-modal.png){: width="350"}|4. 공간 이름을 입력합니다.|
+|![공간 생성 완료](/assets/img/voice-channel/created-view.png){: width="350"}|5. 공간이 생성되었습니다.|
 
 ## 안내 문구 변경
 
@@ -37,11 +37,11 @@ nav_order: 1
 본 안내 문구를 수정해보겠습니다.
 
 |------|---|
-|![관리 명령어](/assets/img/voice-channel/manage-command.png){: width="300"}|1. `/voice 관리` 명령어를 입력해 관리 메세지를 엽니다.|
-|![관리 채널 메인 뷰](/assets/img/voice-channel/main-view.png){: width="300"}|2. `🛠️ 공간 관리` 버튼을 누릅니다.|
-|![공간 선택 뷰](/assets/img/voice-channel/space-list-view.png){: width="300"}|3. 안내 문구를 변경할 공간을 선택해주세요.|
-|![안내 문구 입력](/assets/img/voice-channel/input-welcome-message.png){: width="300"}|4. 안내 문구를 입력해주세요.|
-|![변경된 안내 문구](/assets/img/voice-channel/changed-welcome-message.png){: width="300"}|5. 안내 문구가 변경되었습니다.|
+|![관리 명령어](/assets/img/voice-channel/manage-command.png){: width="350"}|1. `/voice 관리` 명령어를 입력해 관리 메세지를 엽니다.|
+|![관리 채널 메인 뷰](/assets/img/voice-channel/main-view.png){: width="350"}|2. `🛠️ 공간 관리` 버튼을 누릅니다.|
+|![공간 선택 뷰](/assets/img/voice-channel/space-list-view.png){: width="350"}|3. 안내 문구를 변경할 공간을 선택해주세요.|
+|![안내 문구 입력](/assets/img/voice-channel/input-welcome-message.png){: width="350"}|4. 안내 문구를 입력해주세요.|
+|![변경된 안내 문구](/assets/img/voice-channel/changed-welcome-message.png){: width="350"}|5. 안내 문구가 변경되었습니다.|
 
 | 디스코드 특수 문자를 모두 활용할 수 있습니다.
 
