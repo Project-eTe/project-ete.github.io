@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "4. 매칭 공간"
-date:   2022-07-28 11:50:00 +0900
+date:   2022-07-28 23:00:00 +0900
 categories: plugin voicechannel space matching
 parent: "음성채널 플러그인"
 nav_order: 4
