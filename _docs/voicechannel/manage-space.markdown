@@ -62,18 +62,18 @@ nav_order: 3
 음성 채널이 생성될 때 기본으로 보여질 채널 이름을 설정할 수 있습니다.
 
 |---|---|
-|![공간 선택 상태](/assets/img/voice-channel/manage-view.png)|1. 공간 선택 이후 `🔖 채널 이름 설정` 버튼을 눌러주세요.|
-|![채널 이름 선택](/assets/img/voice-channel/select-channel-name.png)|2. `🎲 랜덤 생성` 또는 `📝 수동 입력` 중 하나를 선택해주세요.|
-|![채널 이름 수동 입력](/assets/img/voice-channel/input-channel-name.png)|3. `📝 수동 입력`을 선택한 경우, 원하는 채널 이름을 작성해주세요.|
-|![채널 이름 수정 완료](/assets/img/voice-channel/channel-name-edit-success.png)|4. 채널 이름이 수정되었습니다.|
+|![공간 선택 상태](/assets/img/voice-channel/manage-view.png){: width="350"}|1. 공간 선택 이후 `🔖 채널 이름 설정` 버튼을 눌러주세요.|
+|![채널 이름 선택](/assets/img/voice-channel/select-channel-name.png){: width="350"}|2. `🎲 랜덤 생성` 또는 `📝 수동 입력` 중 하나를 선택해주세요.|
+|![채널 이름 수동 입력](/assets/img/voice-channel/input-channel-name.png){: width="350"}|3. `📝 수동 입력`을 선택한 경우, 원하는 채널 이름을 작성해주세요.|
+|![채널 이름 수정 완료](/assets/img/voice-channel/channel-name-edit-success.png){: width="350"}|4. 채널 이름이 수정되었습니다.|
 
-### 수동 입력시 키워드 별 대치어
-채널 이름을 랜덤으로 생성하는 `🎲 랜덤 생성`과 달리 `📝 수동 입력`은 이름 수정 시 작성한 이름으로 고정됩니다. 이때 아래의 키워드를 활용해 상황에 따라 가변적으로 이름을 생성할 수 있습니다.
+### 키워드 대치
+채널 이름을 랜덤으로 생성하는 `🎲 랜덤 생성`과 달리 `📝 수동 입력`은 입력한 이름으로 고정되며, 아래 키워드를 활용해 상황에 따라 가변적으로 이름을 생성할 수 있습니다.
 
 |---|---|
-| <nickname> | <username> | <game> |
-|---|---|
-|채널 생성 시 채널을 생성한 유저의 서버 닉네임|채널 생성 시 채널을 생성한 유저의 사용자명|유저가 현재 플레이 중인 게임 이름|
+|`<nickname>`|채널 생성 시 채널을 생성한 유저의 서버 닉네임|
+|`<username>`|채널 생성 시 채널을 생성한 유저의 사용자명|
+|`<game>`|유저가 현재 플레이 중인 게임 이름|
 
 | 💡 채널 이름을 무작위로 생성할 경우 형용사와 명사 목록 중 각각 한 개씩 무작위로 선택해 순서대로 이어 보여줍니다.
 
