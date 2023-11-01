@@ -25,4 +25,4 @@ eTeBot은 여러분들께 디스코드를 통해 새롭고 편한 경험을 제�
 
 * [공식 서버 바로가기](https://discord.gg/jnUZukZ)
 * [홈페이지 바로가기](https://etebot.io)
-* [이메일 보내기 (contact@etebot.io)](mailto:contact@etebot.io)
+* [이메일 보내기 (kshgroup@kshgroup.kr)](mailto:kshgroup@kshgroup.kr)
