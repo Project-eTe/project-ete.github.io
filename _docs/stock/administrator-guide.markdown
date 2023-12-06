@@ -3,13 +3,13 @@ layout: post
 title:  "2. 관리자 가이드"
 date:   2023-10-24 12:00:00 +0900
 categories: plugin stock
-parent: "가상 주식 시장 플러그인"
+parent: "eTeBot 가상 주식 시장"
 nav_order: 2
 ---
 # 관리자 가이드
 ---
 
-eTeBot의 가상 주식 시장 플러그인을 통해 서버에 참여한 유저들에게 재미를 안겨주세요!
+eTeBot 가상 주식 시장을 통해 서버에 참여한 유저들에게 재미를 안겨주세요!
 
 ## 서버 활성화
 

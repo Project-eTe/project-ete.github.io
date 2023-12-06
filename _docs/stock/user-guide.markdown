@@ -3,7 +3,7 @@ layout: post
 title:  "1. 유저 가이드"
 date:   2023-10-24 12:00:00 +0900
 categories: plugin stock
-parent: "가상 주식 시장 플러그인"
+parent: "eTeBot 가상 주식 시장"
 nav_order: 1
 ---
 # 유저 가이드
