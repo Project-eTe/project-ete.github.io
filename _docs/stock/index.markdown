@@ -41,4 +41,6 @@ eTeBot 가상 주식 시장에서 거래되는 화폐인 eT(잇, ![eT](/assets/i
 
 ## 더 알아보기
 
-더 자세한 내용은 아래 목차를 참고해주세요!
+지금 바로 서버에 [봇을 초대](https://discord.com/api/oauth2/authorize?client_id=716480850337988660&permissions=2433064976&scope=bot%20applications.commands)하세요!
+
+시스템에 대한 더 자세한 내용은 아래 문서들을 참고해주세요.
