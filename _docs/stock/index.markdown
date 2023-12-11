@@ -25,23 +25,19 @@ eTeBot 가상 주식 시장에서 거래되는 화폐인 eT(잇, ![eT](/assets/i
 
 주가는 AI가 생성하는 트렌드와 뉴스에 따라 10분마다 변동합니다. 트렌드는 가상 주식 시장에서 화두가 되는 주제이며, 뉴스는 이 트렌드를 반영해 생성됩니다.
 
-| ![트렌드](/assets/img/stock/trend.png){: width="100%" } |
-|:--:|
-| 주가 현황 > `🗺️ 트렌드` 버튼 |
-
-| ![뉴스](/assets/img/stock/news.png){: width="100%" } |
-|:--:|
-| 주가 현황 > `📰 뉴스` 버튼 |
+| ![트렌드](/assets/img/stock/trend.png){: width="100%" } | ![뉴스](/assets/img/stock/news.png){: width="100%" } |
+|:--:|:--:|
+| 주가 현황 > `🗺️ 트렌드` 버튼 | 주가 현황 > `📰 뉴스` 버튼 |
 
 또, 랭킹을 통해 다른 유저들과 매매 실력을 겨룰 수도 있습니다!
 
-| ![랭킹](/assets/img/stock/command-ranking.png){: width="100%" } |
+| ![랭킹](/assets/img/stock/command-ranking.png){: width="60%" } |
 |:--:|
 | `/주식 랭킹` 명령어 |
 
 이 모든 내용은 `/s` 또는 `/ㅈ`를 입력해 편하게 확인하고 시작할 수 있습니다.
 
-| ![메인](/assets/img/stock/command-main.png){: width="100%" } |
+| ![메인](/assets/img/stock/command-main.png){: width="60%" } |
 |:--:|
 | `/s` 명령어 |
 
