@@ -39,6 +39,12 @@ eTeBot 가상 주식 시장에서 거래되는 화폐인 eT(잇, ![eT](/assets/i
 |:--:|
 | `/주식 랭킹` 명령어 |
 
+이 모든 내용은 `/s` 또는 `/ㅈ`를 입력해 편하게 확인하고 시작할 수 있습니다.
+
+| ![메인](/assets/img/stock/command-main.png){: width="100%" } |
+|:--:|
+| `/s` 명령어 |
+
 ## 더 알아보기
 
 지금 바로 서버에 [봇을 초대](https://discord.com/api/oauth2/authorize?client_id=716480850337988660&permissions=2433064976&scope=bot%20applications.commands)하세요!
